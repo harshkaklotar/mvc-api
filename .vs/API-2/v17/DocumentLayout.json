@@ -1,0 +1,98 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\ASP.NET\\API-2\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|d:\\asp.net\\api-2\\api-2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|solutionrelative:api-2\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|d:\\asp.net\\api-2\\api-2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|solutionrelative:api-2\\models\\user.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/API_2Context_4d503cee_feba_4205_997b_04863e7fded9/True/SqlTable/dbo.User.sql||{0058A1F7-65F3-4DB9-B3D0-CA7E64DD73CD}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|d:\\asp.net\\api-2\\api-2\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|solutionrelative:api-2\\controllers\\userscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|d:\\asp.net\\api-2\\api-2\\migrations\\20250813113515_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{9708AAD3-B6AC-4BE8-AD76-3DF9BF254752}|API-2\\API-2.csproj|solutionrelative:api-2\\migrations\\20250813113515_initialcreate.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "dbo.User.sql",
+              "DocumentMoniker": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/API_2Context_4d503cee_feba_4205_997b_04863e7fded9/True/SqlTable/dbo.User.sql",
+              "ToolTip": "ViewDataWindow_MSSQL__/_localdb__MSSQLLocalDB/API_2Context_4d503cee_feba_4205_997b_04863e7fded9/True/SqlTable/dbo.User.sql",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000826|",
+              "WhenOpened": "2025-08-14T10:58:53.934Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "20250813113515_InitialCreate.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\API-2\\API-2\\Migrations\\20250813113515_InitialCreate.cs",
+              "RelativeDocumentMoniker": "API-2\\Migrations\\20250813113515_InitialCreate.cs",
+              "ToolTip": "D:\\ASP.NET\\API-2\\API-2\\Migrations\\20250813113515_InitialCreate.cs",
+              "RelativeToolTip": "API-2\\Migrations\\20250813113515_InitialCreate.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T11:35:15.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "UsersController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\API-2\\API-2\\Controllers\\UsersController.cs",
+              "RelativeDocumentMoniker": "API-2\\Controllers\\UsersController.cs",
+              "ToolTip": "D:\\ASP.NET\\API-2\\API-2\\Controllers\\UsersController.cs",
+              "RelativeToolTip": "API-2\\Controllers\\UsersController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAABAAAAAzAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T11:33:46.379Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "User.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\API-2\\API-2\\Models\\User.cs",
+              "RelativeDocumentMoniker": "API-2\\Models\\User.cs",
+              "ToolTip": "D:\\ASP.NET\\API-2\\API-2\\Models\\User.cs",
+              "RelativeToolTip": "API-2\\Models\\User.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAACAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T11:27:45.786Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "D:\\ASP.NET\\API-2\\API-2\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "API-2\\Controllers\\HomeController.cs",
+              "ToolTip": "D:\\ASP.NET\\API-2\\API-2\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "API-2\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAEoAAAAAAAAAAAAswGsAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-13T11:26:05.908Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
